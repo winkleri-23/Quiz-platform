@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { track } from "@vercel/analytics/react";
+import TopNav from "./TopNav.jsx";
 
 // =============================================================================
 // DECODED SECURITY — CATEGORY PAGE: SPECIAL GUEST CONTENT
@@ -58,19 +59,8 @@ export default function GuestCategory() {
         backgroundImage: `radial-gradient(circle at 20% 0%, rgba(230, 72, 51, 0.08), transparent 50%), radial-gradient(circle at 80% 100%, rgba(230, 72, 51, 0.05), transparent 50%)`,
       }}
     >
+      <TopNav />
       <div style={{ maxWidth: 920, margin: "0 auto" }}>
-        <header style={{ marginBottom: 40, display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 12 }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-            <div style={{ width: 10, height: 10, backgroundColor: COLORS.red, borderRadius: "50%", boxShadow: `0 0 12px ${COLORS.red}` }} />
-            <div style={{ fontSize: 12, letterSpacing: 2, color: COLORS.muted }}>DECODED_SECURITY // SPECIAL GUEST</div>
-          </div>
-          <a href="/" style={{ fontSize: 11, letterSpacing: 1.5, color: COLORS.muted, textDecoration: "none", borderBottom: `1px solid ${COLORS.border}`, paddingBottom: 2 }}
-            onMouseEnter={(e) => { e.currentTarget.style.color = COLORS.red; e.currentTarget.style.borderBottomColor = COLORS.red; }}
-            onMouseLeave={(e) => { e.currentTarget.style.color = COLORS.muted; e.currentTarget.style.borderBottomColor = COLORS.border; }}
-          >
-            ← BACK TO HUB
-          </a>
-        </header>
 
         <div style={{ animation: "fadeIn 600ms ease-out", marginBottom: 32 }}>
           <div style={{ fontSize: 11, color: COLORS.red, letterSpacing: 3, marginBottom: 16 }}>&gt; CATEGORY_05</div>
