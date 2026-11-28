@@ -213,7 +213,7 @@ export default function CategoryHub() {
           </div>
 
           <div style={{ fontFamily: fontStack, fontSize: 12, color: COLORS.muted, letterSpacing: 1, lineHeight: 1.7 }}>
-            Built by a Cybersecurity Manager · Companion to the 1,500+ reader Decoded Security newsletter · Everything free
+            Built by a Cybersecurity Manager · Companion to the 1,880+ reader Decoded Security newsletter · Everything free
           </div>
         </section>
 
@@ -387,7 +387,7 @@ export default function CategoryHub() {
             Everything here is built around the Decoded Security newsletter.
           </div>
           <p style={{ fontFamily: sansFont, fontSize: 15, color: COLORS.mutedLight, marginBottom: 20, lineHeight: 1.55, maxWidth: 640 }}>
-            Free weekly cybersecurity breakdowns. AI security, secure coding, exam prep, and the fundamentals nobody explains clearly. 1,500+ readers.
+            Free weekly cybersecurity breakdowns. AI security, secure coding, exam prep, and the fundamentals nobody explains clearly. 1,880+ readers.
           </p>
           <a
             href={SUBSCRIBE_URL}
@@ -399,7 +399,7 @@ export default function CategoryHub() {
               textDecoration: "none", padding: "13px 24px", borderRadius: 8,
             }}
           >
-            Subscribe, it's free →
+            Subscribe here →
           </a>
         </div>
 
