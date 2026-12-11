@@ -36,6 +36,7 @@ import EmailAuthQuiz from "./EmailAuthQuiz.jsx";
 import SiemQuiz from "./SiemQuiz.jsx";
 import IdentityLifecycleQuiz from "./IdentityLifecycleQuiz.jsx";
 import PortsQuiz from "./PortsQuiz.jsx";
+import PamQuiz from "./PamQuiz.jsx";
 import CCReadiness from "./CCReadiness.jsx";
 import CCPlanQuiz from "./CCPlanQuiz.jsx";
 import CCFlashcardsPage from "./CCFlashcardsPage.jsx";
@@ -160,6 +161,7 @@ export default function App() {
   if (route === "article/siem") return <SiemQuiz />;
   if (route === "article/identity-lifecycle") return <IdentityLifecycleQuiz />;
   if (route === "article/ports") return <PortsQuiz />;
+  if (route === "article/privileged-access-management") return <PamQuiz />;
 
   return <CategoryHub />;
 }
