@@ -362,6 +362,30 @@ export default function PamQuiz() {
               {score < totalQ * 0.5 && "Worth re-reading the article end to end. PAM comes up in almost every security management interview, and it is heavy on CISSP Domain 5. The details matter."}
             </p>
 
+            {/* COMMENT YOUR SCORE — drives engagement on the Substack article */}
+            <div style={{ border: `1px solid ${COLORS.red}`, backgroundColor: "rgba(230, 72, 51, 0.04)", padding: 24, marginBottom: 32 }}>
+              <div style={{ fontSize: 11, color: COLORS.red, letterSpacing: 3, marginBottom: 10 }}>SHARE YOUR SCORE</div>
+              <div style={{ fontSize: 18, fontWeight: 700, marginBottom: 8, lineHeight: 1.3 }}>
+                Comment {score}/{totalQ} under the article.
+              </div>
+              <p style={{ fontSize: 13, color: "#cccccc", marginBottom: 16, lineHeight: 1.55 }}>
+                Compare your score with other readers. See which PAM concepts tripped them up. Ask questions if any answer surprised you.
+              </p>
+              <a href={`${articleUrl}/comments`} target="_blank" rel="noopener noreferrer"
+                onClick={() => track("comment_score_clicked", { quiz: "article_pam", score, total: totalQ })}
+                style={{
+                  display: "inline-block", fontFamily: fontStack, fontSize: 14, fontWeight: 600,
+                  letterSpacing: 1.5, color: COLORS.white, backgroundColor: COLORS.red,
+                  textDecoration: "none", padding: "14px 28px",
+                  transition: "transform 150ms, box-shadow 150ms",
+                }}
+                onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-2px)"; e.currentTarget.style.boxShadow = `0 8px 24px rgba(230, 72, 51, 0.3)`; }}
+                onMouseLeave={(e) => { e.currentTarget.style.transform = "translateY(0)"; e.currentTarget.style.boxShadow = "none"; }}
+              >
+                COMMENT YOUR SCORE ↗
+              </a>
+            </div>
+
             {missed.length > 0 && (
               <div style={{ marginBottom: 40 }}>
                 <div style={{ fontSize: 11, color: COLORS.red, letterSpacing: 3, marginBottom: 16 }}>&gt; REVISIT THE ARTICLE</div>
